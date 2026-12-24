@@ -1,17 +1,18 @@
+
 class Solution {
 public:
-  int res=0;
-    int check(TreeNode* &root){
-     if(root==NULL) return 0;
-     int left=check(root->left);
-     int right=check(root->right);
-     int sum=left+right;
-     res=max(res,sum);
-     return 1+max(left,right);
+    int dia = 0;
+    int height(TreeNode* root) {
+        if (root == NULL)
+            return 0;
+        int leftheight = height(root->left);
+        int rightheight = height(root->right);
+        // use to find height
+        dia = max(dia, leftheight + rightheight);
+        return 1 + max(leftheight, rightheight);
     }
     int diameterOfBinaryTree(TreeNode* root) {
-        
-           check(root);
-        return res;
+        height(root);
+        return dia;
     }
 };
