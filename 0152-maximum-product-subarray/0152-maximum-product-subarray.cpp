@@ -1,17 +1,17 @@
 class Solution {
 public:
     int maxProduct(vector<int>& nums) {
-        int minend=nums[0];
-        int maxend=nums[0];
-        int res=nums[0];
+        int mn=nums[0];
+        int mx=nums[0];
+        int ans=nums[0];
         for(int i=1;i<nums.size();i++){
             int v1=nums[i];
-            int v2=minend*nums[i];
-            int v3=maxend*nums[i];
-            maxend=max(v1,max(v2,v3));
-            minend=min(v1,min(v2,v3));
-            res=max(res,max(maxend,minend));
+            int v2=nums[i]*mn;
+            int v3=nums[i]*mx;
+            mn=max(v3,max(v1,v2));
+            mx=min(v3,min(v1,v2));
+            ans=max(ans,max(mn,mx));
         }
-        return res;
+        return ans;
     }
 };
