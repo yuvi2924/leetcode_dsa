@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/yuvi2924/leetcode_dsa/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/yuvi2924/leetcode_dsa/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/yuvi2924/leetcode_dsa/tree/master/0300-longest-increasing-subsequence) |
+| [0322-coin-change](https://github.com/yuvi2924/leetcode_dsa/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/yuvi2924/leetcode_dsa/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/yuvi2924/leetcode_dsa/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/yuvi2924/leetcode_dsa/tree/master/0485-max-consecutive-ones) |
@@ -215,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/yuvi2924/leetcode_dsa/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/yuvi2924/leetcode_dsa/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/yuvi2924/leetcode_dsa/tree/master/0300-longest-increasing-subsequence) |
+| [0322-coin-change](https://github.com/yuvi2924/leetcode_dsa/tree/master/0322-coin-change) |
 | [0494-target-sum](https://github.com/yuvi2924/leetcode_dsa/tree/master/0494-target-sum) |
 | [0516-longest-palindromic-subsequence](https://github.com/yuvi2924/leetcode_dsa/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/yuvi2924/leetcode_dsa/tree/master/0518-coin-change-ii) |
@@ -356,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/yuvi2924/leetcode_dsa/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/yuvi2924/leetcode_dsa/tree/master/0226-invert-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/yuvi2924/leetcode_dsa/tree/master/0301-remove-invalid-parentheses) |
+| [0322-coin-change](https://github.com/yuvi2924/leetcode_dsa/tree/master/0322-coin-change) |
 | [0994-rotting-oranges](https://github.com/yuvi2924/leetcode_dsa/tree/master/0994-rotting-oranges) |
 ## Binary Tree
 |  |
@@ -475,6 +478,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/yuvi2924/leetcode_dsa/tree/master/0322-coin-change) |
 | [0494-target-sum](https://github.com/yuvi2924/leetcode_dsa/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/yuvi2924/leetcode_dsa/tree/master/0518-coin-change-ii) |
 | [1049-last-stone-weight-ii](https://github.com/yuvi2924/leetcode_dsa/tree/master/1049-last-stone-weight-ii) |
@@ -486,6 +490,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Complete Knapsack
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/yuvi2924/leetcode_dsa/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/yuvi2924/leetcode_dsa/tree/master/0518-coin-change-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
